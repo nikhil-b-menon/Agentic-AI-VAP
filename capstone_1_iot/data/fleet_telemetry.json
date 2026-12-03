@@ -1,6 +1,99 @@
 [
-  {"node_id": "NODE-01", "bus_v": 24.1, "vds_peak_v": 48.0, "temp_c": 46.2, "status": "ok"},
-  {"node_id": "NODE-02", "bus_v": 24.4, "vds_peak_v": 108.5, "temp_c": 94.8, "status": "critical_overvoltage"},
-  {"node_id": "NODE-03", "bus_v": 23.9, "vds_peak_v": 52.3, "temp_c": 49.0, "status": "ok"},
-  {"node_id": "NODE-04", "bus_v": 11.2, "vds_peak_v": 31.0, "temp_c": 79.5, "status": "brownout_warning"}
+  {
+    "node_id": "NODE-01",
+    "bus_v": 24.1,
+    "vds_peak_v": 48.0,
+    "temp_c": 46.2,
+    "status": "ok"
+  },
+  {
+    "node_id": "NODE-02",
+    "bus_v": 24.4,
+    "vds_peak_v": 108.5,
+    "temp_c": 94.8,
+    "status": "critical_overvoltage"
+  },
+  {
+    "node_id": "NODE-03",
+    "bus_v": 23.9,
+    "vds_peak_v": 52.3,
+    "temp_c": 49.0,
+    "status": "ok"
+  },
+  {
+    "node_id": "NODE-04",
+    "bus_v": 11.2,
+    "vds_peak_v": 31.0,
+    "temp_c": 79.5,
+    "status": "brownout_warning"
+  },
+  {
+    "node_id": "NODE-05",
+    "bus_v": 24.0,
+    "vds_peak_v": 55.1,
+    "temp_c": 51.4,
+    "status": "ok"
+  },
+  {
+    "node_id": "NODE-06",
+    "bus_v": 24.2,
+    "vds_peak_v": 61.0,
+    "temp_c": 89.6,
+    "status": "thermal_fault"
+  },
+  {
+    "node_id": "NODE-07",
+    "bus_v": 23.8,
+    "vds_peak_v": 114.2,
+    "temp_c": 64.0,
+    "status": "vds_spike"
+  },
+  {
+    "node_id": "NODE-08",
+    "bus_v": 16.5,
+    "vds_peak_v": 42.0,
+    "temp_c": 58.3,
+    "status": "brownout_warning"
+  },
+  {
+    "node_id": "NODE-09",
+    "bus_v": 24.3,
+    "vds_peak_v": 49.5,
+    "temp_c": 44.1,
+    "status": "ok"
+  },
+  {
+    "node_id": "NODE-10",
+    "bus_v": 24.1,
+    "vds_peak_v": "NaN",
+    "temp_c": 53.0,
+    "status": "corrupt_telemetry"
+  },
+  {
+    "bus_v": 24.0,
+    "vds_peak_v": 50.2,
+    "temp_c": 48.5,
+    "status": "missing_id"
+  },
+  {
+    "node_id": "NODE-11",
+    "bus_v": 29.4,
+    "vds_peak_v": 72.0,
+    "temp_c": 76.2,
+    "status": "bus_overvoltage"
+  },
+  {
+    "node_id": "NODE-12",
+    "bus_v": 23.7,
+    "vds_peak_v": 102.8,
+    "temp_c": 91.2,
+    "status": "combined_fault"
+  },
+  {
+    "node_id": "NODE-13",
+    "bus_v": 24.0,
+    "vds_peak_v": 47.2,
+    "temp_c": 45.0,
+    "status": "ok"
+  }
 ]
